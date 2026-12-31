@@ -4,9 +4,9 @@
     "next_expiry": "20270114",
     "today": "20261230",
     "as_of": "20261230",
-    "calendar_today": "20261231",
+    "calendar_today": "20270101",
     "source": "krx_live",
-    "generated_at": "2026-12-31T11:01:35+09:00",
+    "generated_at": "2027-01-01T07:18:54+09:00",
     "update_schedule": "next_business_day_08:00_KST",
     "cycles": {
       "index_futures": {
